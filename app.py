@@ -38,7 +38,9 @@ def get_client():
     return genai.Client(api_key=API_KEY)
 
 
+@st.cache_data(show_spinner=False, max_entries=500)
 def llm(prompt: str) -> str:
+    """Cached: the same question is answered from memory, so it doesn't use the daily AI quota."""
     resp = get_client().models.generate_content(model=MODEL, contents=prompt)
     return resp.text or ""
 
