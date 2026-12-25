@@ -1,0 +1,1036 @@
+date_key,branch,account,budget_amount
+20250101,Lahore,Interest Income - Personal,7020000.0
+20250101,Lahore,Interest Income - SME,9180000.0
+20250101,Lahore,Advisory Fees,2835000.0
+20250101,Lahore,Insurance Commission,1890000.0
+20250101,Lahore,Staff Costs,5805000.0
+20250101,Lahore,Rent & Utilities,1485000.0
+20250101,Lahore,Marketing,945000.0
+20250101,Lahore,IT & Systems,810000.0
+20250101,Lahore,Loan Loss Provision,2025000.0
+20250101,Karachi,Interest Income - Personal,7800000.0
+20250101,Karachi,Interest Income - SME,10200000.0
+20250101,Karachi,Advisory Fees,3150000.0
+20250101,Karachi,Insurance Commission,2100000.0
+20250101,Karachi,Staff Costs,6450000.0
+20250101,Karachi,Rent & Utilities,1650000.0
+20250101,Karachi,Marketing,1050000.0
+20250101,Karachi,IT & Systems,900000.0
+20250101,Karachi,Loan Loss Provision,2250000.0
+20250101,Islamabad,Interest Income - Personal,5720000.0
+20250101,Islamabad,Interest Income - SME,7480000.0
+20250101,Islamabad,Advisory Fees,2310000.0
+20250101,Islamabad,Insurance Commission,1540000.0
+20250101,Islamabad,Staff Costs,4730000.0
+20250101,Islamabad,Rent & Utilities,1210000.0
+20250101,Islamabad,Marketing,770000.0
+20250101,Islamabad,IT & Systems,660000.0
+20250101,Islamabad,Loan Loss Provision,1650000.0
+20250101,Faisalabad,Interest Income - Personal,4160000.0
+20250101,Faisalabad,Interest Income - SME,5440000.0
+20250101,Faisalabad,Advisory Fees,1680000.0
+20250101,Faisalabad,Insurance Commission,1120000.0
+20250101,Faisalabad,Staff Costs,3440000.0
+20250101,Faisalabad,Rent & Utilities,880000.0
+20250101,Faisalabad,Marketing,560000.0
+20250101,Faisalabad,IT & Systems,480000.0
+20250101,Faisalabad,Loan Loss Provision,1200000.0
+20250101,Multan,Interest Income - Personal,3380000.0
+20250101,Multan,Interest Income - SME,4420000.0
+20250101,Multan,Advisory Fees,1365000.0
+20250101,Multan,Insurance Commission,910000.0
+20250101,Multan,Staff Costs,2795000.0
+20250101,Multan,Rent & Utilities,715000.0
+20250101,Multan,Marketing,455000.0
+20250101,Multan,IT & Systems,390000.0
+20250101,Multan,Loan Loss Provision,975000.0
+20250201,Lahore,Interest Income - Personal,7097220.0
+20250201,Lahore,Interest Income - SME,9280980.0
+20250201,Lahore,Advisory Fees,2866185.0
+20250201,Lahore,Insurance Commission,1910790.0
+20250201,Lahore,Staff Costs,5868855.0
+20250201,Lahore,Rent & Utilities,1501335.0
+20250201,Lahore,Marketing,955395.0
+20250201,Lahore,IT & Systems,818910.0
+20250201,Lahore,Loan Loss Provision,2047275.0
+20250201,Karachi,Interest Income - Personal,7885800.0
+20250201,Karachi,Interest Income - SME,10312200.0
+20250201,Karachi,Advisory Fees,3184650.0
+20250201,Karachi,Insurance Commission,2123100.0
+20250201,Karachi,Staff Costs,6520950.0
+20250201,Karachi,Rent & Utilities,1668150.0
+20250201,Karachi,Marketing,1061550.0
+20250201,Karachi,IT & Systems,909900.0
+20250201,Karachi,Loan Loss Provision,2274750.0
+20250201,Islamabad,Interest Income - Personal,5782920.0
+20250201,Islamabad,Interest Income - SME,7562280.0
+20250201,Islamabad,Advisory Fees,2335410.0
+20250201,Islamabad,Insurance Commission,1556940.0
+20250201,Islamabad,Staff Costs,4782030.0
+20250201,Islamabad,Rent & Utilities,1223310.0
+20250201,Islamabad,Marketing,778470.0
+20250201,Islamabad,IT & Systems,667260.0
+20250201,Islamabad,Loan Loss Provision,1668150.0
+20250201,Faisalabad,Interest Income - Personal,4205760.0
+20250201,Faisalabad,Interest Income - SME,5499840.0
+20250201,Faisalabad,Advisory Fees,1698480.0
+20250201,Faisalabad,Insurance Commission,1132320.0
+20250201,Faisalabad,Staff Costs,3477840.0
+20250201,Faisalabad,Rent & Utilities,889680.0
+20250201,Faisalabad,Marketing,566160.0
+20250201,Faisalabad,IT & Systems,485280.0
+20250201,Faisalabad,Loan Loss Provision,1213200.0
+20250201,Multan,Interest Income - Personal,3417180.0
+20250201,Multan,Interest Income - SME,4468620.0
+20250201,Multan,Advisory Fees,1380015.0
+20250201,Multan,Insurance Commission,920010.0
+20250201,Multan,Staff Costs,2825745.0
+20250201,Multan,Rent & Utilities,722865.0
+20250201,Multan,Marketing,460005.0
+20250201,Multan,IT & Systems,394290.0
+20250201,Multan,Loan Loss Provision,985725.0
+20250301,Lahore,Interest Income - Personal,7174440.0
+20250301,Lahore,Interest Income - SME,9381960.0
+20250301,Lahore,Advisory Fees,2897370.0
+20250301,Lahore,Insurance Commission,1931580.0
+20250301,Lahore,Staff Costs,5932710.0
+20250301,Lahore,Rent & Utilities,1517670.0
+20250301,Lahore,Marketing,965790.0
+20250301,Lahore,IT & Systems,827820.0
+20250301,Lahore,Loan Loss Provision,2069550.0
+20250301,Karachi,Interest Income - Personal,7971600.0
+20250301,Karachi,Interest Income - SME,10424400.0
+20250301,Karachi,Advisory Fees,3219300.0
+20250301,Karachi,Insurance Commission,2146200.0
+20250301,Karachi,Staff Costs,6591900.0
+20250301,Karachi,Rent & Utilities,1686300.0
+20250301,Karachi,Marketing,1073100.0
+20250301,Karachi,IT & Systems,919800.0
+20250301,Karachi,Loan Loss Provision,2299500.0
+20250301,Islamabad,Interest Income - Personal,5845840.0
+20250301,Islamabad,Interest Income - SME,7644560.0
+20250301,Islamabad,Advisory Fees,2360820.0
+20250301,Islamabad,Insurance Commission,1573880.0
+20250301,Islamabad,Staff Costs,4834060.0
+20250301,Islamabad,Rent & Utilities,1236620.0
+20250301,Islamabad,Marketing,786940.0
+20250301,Islamabad,IT & Systems,674520.0
+20250301,Islamabad,Loan Loss Provision,1686300.0
+20250301,Faisalabad,Interest Income - Personal,4251520.0
+20250301,Faisalabad,Interest Income - SME,5559680.0
+20250301,Faisalabad,Advisory Fees,1716960.0
+20250301,Faisalabad,Insurance Commission,1144640.0
+20250301,Faisalabad,Staff Costs,3515680.0
+20250301,Faisalabad,Rent & Utilities,899360.0
+20250301,Faisalabad,Marketing,572320.0
+20250301,Faisalabad,IT & Systems,490560.0
+20250301,Faisalabad,Loan Loss Provision,1226400.0
+20250301,Multan,Interest Income - Personal,3454360.0
+20250301,Multan,Interest Income - SME,4517240.0
+20250301,Multan,Advisory Fees,1395030.0
+20250301,Multan,Insurance Commission,930020.0
+20250301,Multan,Staff Costs,2856490.0
+20250301,Multan,Rent & Utilities,730730.0
+20250301,Multan,Marketing,465010.0
+20250301,Multan,IT & Systems,398580.0
+20250301,Multan,Loan Loss Provision,996450.0
+20250401,Lahore,Interest Income - Personal,7251660.0
+20250401,Lahore,Interest Income - SME,9482940.0
+20250401,Lahore,Advisory Fees,2928555.0
+20250401,Lahore,Insurance Commission,1952370.0
+20250401,Lahore,Staff Costs,5996565.0
+20250401,Lahore,Rent & Utilities,1534005.0
+20250401,Lahore,Marketing,976185.0
+20250401,Lahore,IT & Systems,836730.0
+20250401,Lahore,Loan Loss Provision,2091825.0
+20250401,Karachi,Interest Income - Personal,8057400.0
+20250401,Karachi,Interest Income - SME,10536600.0
+20250401,Karachi,Advisory Fees,3253950.0
+20250401,Karachi,Insurance Commission,2169300.0
+20250401,Karachi,Staff Costs,6662850.0
+20250401,Karachi,Rent & Utilities,1704450.0
+20250401,Karachi,Marketing,1084650.0
+20250401,Karachi,IT & Systems,929700.0
+20250401,Karachi,Loan Loss Provision,2324250.0
+20250401,Islamabad,Interest Income - Personal,5908760.0
+20250401,Islamabad,Interest Income - SME,7726840.0
+20250401,Islamabad,Advisory Fees,2386230.0
+20250401,Islamabad,Insurance Commission,1590820.0
+20250401,Islamabad,Staff Costs,4886090.0
+20250401,Islamabad,Rent & Utilities,1249930.0
+20250401,Islamabad,Marketing,795410.0
+20250401,Islamabad,IT & Systems,681780.0
+20250401,Islamabad,Loan Loss Provision,1704450.0
+20250401,Faisalabad,Interest Income - Personal,4297280.0
+20250401,Faisalabad,Interest Income - SME,5619520.0
+20250401,Faisalabad,Advisory Fees,1735440.0
+20250401,Faisalabad,Insurance Commission,1156960.0
+20250401,Faisalabad,Staff Costs,3553520.0
+20250401,Faisalabad,Rent & Utilities,909040.0
+20250401,Faisalabad,Marketing,578480.0
+20250401,Faisalabad,IT & Systems,495840.0
+20250401,Faisalabad,Loan Loss Provision,1239600.0
+20250401,Multan,Interest Income - Personal,3491540.0
+20250401,Multan,Interest Income - SME,4565860.0
+20250401,Multan,Advisory Fees,1410045.0
+20250401,Multan,Insurance Commission,940030.0
+20250401,Multan,Staff Costs,2887235.0
+20250401,Multan,Rent & Utilities,738595.0
+20250401,Multan,Marketing,470015.0
+20250401,Multan,IT & Systems,402870.0
+20250401,Multan,Loan Loss Provision,1007175.0
+20250501,Lahore,Interest Income - Personal,7328880.0
+20250501,Lahore,Interest Income - SME,9583920.0
+20250501,Lahore,Advisory Fees,2959740.0
+20250501,Lahore,Insurance Commission,1973160.0
+20250501,Lahore,Staff Costs,6060420.0
+20250501,Lahore,Rent & Utilities,1550340.0
+20250501,Lahore,Marketing,986580.0
+20250501,Lahore,IT & Systems,845640.0
+20250501,Lahore,Loan Loss Provision,2114100.0
+20250501,Karachi,Interest Income - Personal,8143200.0
+20250501,Karachi,Interest Income - SME,10648800.0
+20250501,Karachi,Advisory Fees,3288600.0
+20250501,Karachi,Insurance Commission,2192400.0
+20250501,Karachi,Staff Costs,6733800.0
+20250501,Karachi,Rent & Utilities,1722600.0
+20250501,Karachi,Marketing,1096200.0
+20250501,Karachi,IT & Systems,939600.0
+20250501,Karachi,Loan Loss Provision,2349000.0
+20250501,Islamabad,Interest Income - Personal,5971680.0
+20250501,Islamabad,Interest Income - SME,7809120.0
+20250501,Islamabad,Advisory Fees,2411640.0
+20250501,Islamabad,Insurance Commission,1607760.0
+20250501,Islamabad,Staff Costs,4938120.0
+20250501,Islamabad,Rent & Utilities,1263240.0
+20250501,Islamabad,Marketing,803880.0
+20250501,Islamabad,IT & Systems,689040.0
+20250501,Islamabad,Loan Loss Provision,1722600.0
+20250501,Faisalabad,Interest Income - Personal,4343040.0
+20250501,Faisalabad,Interest Income - SME,5679360.0
+20250501,Faisalabad,Advisory Fees,1753920.0
+20250501,Faisalabad,Insurance Commission,1169280.0
+20250501,Faisalabad,Staff Costs,3591360.0
+20250501,Faisalabad,Rent & Utilities,918720.0
+20250501,Faisalabad,Marketing,584640.0
+20250501,Faisalabad,IT & Systems,501120.0
+20250501,Faisalabad,Loan Loss Provision,1252800.0
+20250501,Multan,Interest Income - Personal,3528720.0
+20250501,Multan,Interest Income - SME,4614480.0
+20250501,Multan,Advisory Fees,1425060.0
+20250501,Multan,Insurance Commission,950040.0
+20250501,Multan,Staff Costs,2917980.0
+20250501,Multan,Rent & Utilities,746460.0
+20250501,Multan,Marketing,475020.0
+20250501,Multan,IT & Systems,407160.0
+20250501,Multan,Loan Loss Provision,1017900.0
+20250601,Lahore,Interest Income - Personal,7406100.0
+20250601,Lahore,Interest Income - SME,9684900.0
+20250601,Lahore,Advisory Fees,2990925.0
+20250601,Lahore,Insurance Commission,1993950.0
+20250601,Lahore,Staff Costs,6124275.0
+20250601,Lahore,Rent & Utilities,1566675.0
+20250601,Lahore,Marketing,996975.0
+20250601,Lahore,IT & Systems,854550.0
+20250601,Lahore,Loan Loss Provision,2136375.0
+20250601,Karachi,Interest Income - Personal,8229000.0
+20250601,Karachi,Interest Income - SME,10761000.0
+20250601,Karachi,Advisory Fees,3323250.0
+20250601,Karachi,Insurance Commission,2215500.0
+20250601,Karachi,Staff Costs,6804750.0
+20250601,Karachi,Rent & Utilities,1740750.0
+20250601,Karachi,Marketing,1107750.0
+20250601,Karachi,IT & Systems,949500.0
+20250601,Karachi,Loan Loss Provision,2373750.0
+20250601,Islamabad,Interest Income - Personal,6034600.0
+20250601,Islamabad,Interest Income - SME,7891400.0
+20250601,Islamabad,Advisory Fees,2437050.0
+20250601,Islamabad,Insurance Commission,1624700.0
+20250601,Islamabad,Staff Costs,4990150.0
+20250601,Islamabad,Rent & Utilities,1276550.0
+20250601,Islamabad,Marketing,812350.0
+20250601,Islamabad,IT & Systems,696300.0
+20250601,Islamabad,Loan Loss Provision,1740750.0
+20250601,Faisalabad,Interest Income - Personal,4388800.0
+20250601,Faisalabad,Interest Income - SME,5739200.0
+20250601,Faisalabad,Advisory Fees,1772400.0
+20250601,Faisalabad,Insurance Commission,1181600.0
+20250601,Faisalabad,Staff Costs,3629200.0
+20250601,Faisalabad,Rent & Utilities,928400.0
+20250601,Faisalabad,Marketing,590800.0
+20250601,Faisalabad,IT & Systems,506400.0
+20250601,Faisalabad,Loan Loss Provision,1266000.0
+20250601,Multan,Interest Income - Personal,3565900.0
+20250601,Multan,Interest Income - SME,4663100.0
+20250601,Multan,Advisory Fees,1440075.0
+20250601,Multan,Insurance Commission,960050.0
+20250601,Multan,Staff Costs,2948725.0
+20250601,Multan,Rent & Utilities,754325.0
+20250601,Multan,Marketing,480025.0
+20250601,Multan,IT & Systems,411450.0
+20250601,Multan,Loan Loss Provision,1028625.0
+20250701,Lahore,Interest Income - Personal,7483320.0
+20250701,Lahore,Interest Income - SME,9785880.0
+20250701,Lahore,Advisory Fees,3022110.0
+20250701,Lahore,Insurance Commission,2014740.0
+20250701,Lahore,Staff Costs,6188130.0
+20250701,Lahore,Rent & Utilities,1583010.0
+20250701,Lahore,Marketing,1007370.0
+20250701,Lahore,IT & Systems,863460.0
+20250701,Lahore,Loan Loss Provision,2158650.0
+20250701,Karachi,Interest Income - Personal,8314800.0
+20250701,Karachi,Interest Income - SME,10873200.0
+20250701,Karachi,Advisory Fees,3357900.0
+20250701,Karachi,Insurance Commission,2238600.0
+20250701,Karachi,Staff Costs,6875700.0
+20250701,Karachi,Rent & Utilities,1758900.0
+20250701,Karachi,Marketing,1119300.0
+20250701,Karachi,IT & Systems,959400.0
+20250701,Karachi,Loan Loss Provision,2398500.0
+20250701,Islamabad,Interest Income - Personal,6097520.0
+20250701,Islamabad,Interest Income - SME,7973680.0
+20250701,Islamabad,Advisory Fees,2462460.0
+20250701,Islamabad,Insurance Commission,1641640.0
+20250701,Islamabad,Staff Costs,5042180.0
+20250701,Islamabad,Rent & Utilities,1289860.0
+20250701,Islamabad,Marketing,820820.0
+20250701,Islamabad,IT & Systems,703560.0
+20250701,Islamabad,Loan Loss Provision,1758900.0
+20250701,Faisalabad,Interest Income - Personal,4434560.0
+20250701,Faisalabad,Interest Income - SME,5799040.0
+20250701,Faisalabad,Advisory Fees,1790880.0
+20250701,Faisalabad,Insurance Commission,1193920.0
+20250701,Faisalabad,Staff Costs,3667040.0
+20250701,Faisalabad,Rent & Utilities,938080.0
+20250701,Faisalabad,Marketing,596960.0
+20250701,Faisalabad,IT & Systems,511680.0
+20250701,Faisalabad,Loan Loss Provision,1279200.0
+20250701,Multan,Interest Income - Personal,3603080.0
+20250701,Multan,Interest Income - SME,4711720.0
+20250701,Multan,Advisory Fees,1455090.0
+20250701,Multan,Insurance Commission,970060.0
+20250701,Multan,Staff Costs,2979470.0
+20250701,Multan,Rent & Utilities,762190.0
+20250701,Multan,Marketing,485030.0
+20250701,Multan,IT & Systems,415740.0
+20250701,Multan,Loan Loss Provision,1039350.0
+20250801,Lahore,Interest Income - Personal,7560540.0
+20250801,Lahore,Interest Income - SME,9886860.0
+20250801,Lahore,Advisory Fees,3053295.0
+20250801,Lahore,Insurance Commission,2035530.0
+20250801,Lahore,Staff Costs,6251985.0
+20250801,Lahore,Rent & Utilities,1599345.0
+20250801,Lahore,Marketing,1017765.0
+20250801,Lahore,IT & Systems,872370.0
+20250801,Lahore,Loan Loss Provision,2180925.0
+20250801,Karachi,Interest Income - Personal,8400600.0
+20250801,Karachi,Interest Income - SME,10985400.0
+20250801,Karachi,Advisory Fees,3392550.0
+20250801,Karachi,Insurance Commission,2261700.0
+20250801,Karachi,Staff Costs,6946650.0
+20250801,Karachi,Rent & Utilities,1777050.0
+20250801,Karachi,Marketing,1130850.0
+20250801,Karachi,IT & Systems,969300.0
+20250801,Karachi,Loan Loss Provision,2423250.0
+20250801,Islamabad,Interest Income - Personal,6160440.0
+20250801,Islamabad,Interest Income - SME,8055960.0
+20250801,Islamabad,Advisory Fees,2487870.0
+20250801,Islamabad,Insurance Commission,1658580.0
+20250801,Islamabad,Staff Costs,5094210.0
+20250801,Islamabad,Rent & Utilities,1303170.0
+20250801,Islamabad,Marketing,829290.0
+20250801,Islamabad,IT & Systems,710820.0
+20250801,Islamabad,Loan Loss Provision,1777050.0
+20250801,Faisalabad,Interest Income - Personal,4480320.0
+20250801,Faisalabad,Interest Income - SME,5858880.0
+20250801,Faisalabad,Advisory Fees,1809360.0
+20250801,Faisalabad,Insurance Commission,1206240.0
+20250801,Faisalabad,Staff Costs,3704880.0
+20250801,Faisalabad,Rent & Utilities,947760.0
+20250801,Faisalabad,Marketing,603120.0
+20250801,Faisalabad,IT & Systems,516960.0
+20250801,Faisalabad,Loan Loss Provision,1292400.0
+20250801,Multan,Interest Income - Personal,3640260.0
+20250801,Multan,Interest Income - SME,4760340.0
+20250801,Multan,Advisory Fees,1470105.0
+20250801,Multan,Insurance Commission,980070.0
+20250801,Multan,Staff Costs,3010215.0
+20250801,Multan,Rent & Utilities,770055.0
+20250801,Multan,Marketing,490035.0
+20250801,Multan,IT & Systems,420030.0
+20250801,Multan,Loan Loss Provision,1050075.0
+20250901,Lahore,Interest Income - Personal,7637760.0
+20250901,Lahore,Interest Income - SME,9987840.0
+20250901,Lahore,Advisory Fees,3084480.0
+20250901,Lahore,Insurance Commission,2056320.0
+20250901,Lahore,Staff Costs,6315840.0
+20250901,Lahore,Rent & Utilities,1615680.0
+20250901,Lahore,Marketing,1028160.0
+20250901,Lahore,IT & Systems,881280.0
+20250901,Lahore,Loan Loss Provision,2203200.0
+20250901,Karachi,Interest Income - Personal,8486400.0
+20250901,Karachi,Interest Income - SME,11097600.0
+20250901,Karachi,Advisory Fees,3427200.0
+20250901,Karachi,Insurance Commission,2284800.0
+20250901,Karachi,Staff Costs,7017600.0
+20250901,Karachi,Rent & Utilities,1795200.0
+20250901,Karachi,Marketing,1142400.0
+20250901,Karachi,IT & Systems,979200.0
+20250901,Karachi,Loan Loss Provision,2448000.0
+20250901,Islamabad,Interest Income - Personal,6223360.0
+20250901,Islamabad,Interest Income - SME,8138240.0
+20250901,Islamabad,Advisory Fees,2513280.0
+20250901,Islamabad,Insurance Commission,1675520.0
+20250901,Islamabad,Staff Costs,5146240.0
+20250901,Islamabad,Rent & Utilities,1316480.0
+20250901,Islamabad,Marketing,837760.0
+20250901,Islamabad,IT & Systems,718080.0
+20250901,Islamabad,Loan Loss Provision,1795200.0
+20250901,Faisalabad,Interest Income - Personal,4526080.0
+20250901,Faisalabad,Interest Income - SME,5918720.0
+20250901,Faisalabad,Advisory Fees,1827840.0
+20250901,Faisalabad,Insurance Commission,1218560.0
+20250901,Faisalabad,Staff Costs,3742720.0
+20250901,Faisalabad,Rent & Utilities,957440.0
+20250901,Faisalabad,Marketing,609280.0
+20250901,Faisalabad,IT & Systems,522240.0
+20250901,Faisalabad,Loan Loss Provision,1305600.0
+20250901,Multan,Interest Income - Personal,3677440.0
+20250901,Multan,Interest Income - SME,4808960.0
+20250901,Multan,Advisory Fees,1485120.0
+20250901,Multan,Insurance Commission,990080.0
+20250901,Multan,Staff Costs,3040960.0
+20250901,Multan,Rent & Utilities,777920.0
+20250901,Multan,Marketing,495040.0
+20250901,Multan,IT & Systems,424320.0
+20250901,Multan,Loan Loss Provision,1060800.0
+20251001,Lahore,Interest Income - Personal,7714980.0
+20251001,Lahore,Interest Income - SME,10088820.0
+20251001,Lahore,Advisory Fees,3115665.0
+20251001,Lahore,Insurance Commission,2077110.0
+20251001,Lahore,Staff Costs,6379695.0
+20251001,Lahore,Rent & Utilities,1632015.0
+20251001,Lahore,Marketing,1038555.0
+20251001,Lahore,IT & Systems,890190.0
+20251001,Lahore,Loan Loss Provision,2225475.0
+20251001,Karachi,Interest Income - Personal,8572200.0
+20251001,Karachi,Interest Income - SME,11209800.0
+20251001,Karachi,Advisory Fees,3461850.0
+20251001,Karachi,Insurance Commission,2307900.0
+20251001,Karachi,Staff Costs,7088550.0
+20251001,Karachi,Rent & Utilities,1813350.0
+20251001,Karachi,Marketing,1153950.0
+20251001,Karachi,IT & Systems,989100.0
+20251001,Karachi,Loan Loss Provision,2472750.0
+20251001,Islamabad,Interest Income - Personal,6286280.0
+20251001,Islamabad,Interest Income - SME,8220520.0
+20251001,Islamabad,Advisory Fees,2538690.0
+20251001,Islamabad,Insurance Commission,1692460.0
+20251001,Islamabad,Staff Costs,5198270.0
+20251001,Islamabad,Rent & Utilities,1329790.0
+20251001,Islamabad,Marketing,846230.0
+20251001,Islamabad,IT & Systems,725340.0
+20251001,Islamabad,Loan Loss Provision,1813350.0
+20251001,Faisalabad,Interest Income - Personal,4571840.0
+20251001,Faisalabad,Interest Income - SME,5978560.0
+20251001,Faisalabad,Advisory Fees,1846320.0
+20251001,Faisalabad,Insurance Commission,1230880.0
+20251001,Faisalabad,Staff Costs,3780560.0
+20251001,Faisalabad,Rent & Utilities,967120.0
+20251001,Faisalabad,Marketing,615440.0
+20251001,Faisalabad,IT & Systems,527520.0
+20251001,Faisalabad,Loan Loss Provision,1318800.0
+20251001,Multan,Interest Income - Personal,3714620.0
+20251001,Multan,Interest Income - SME,4857580.0
+20251001,Multan,Advisory Fees,1500135.0
+20251001,Multan,Insurance Commission,1000090.0
+20251001,Multan,Staff Costs,3071705.0
+20251001,Multan,Rent & Utilities,785785.0
+20251001,Multan,Marketing,500045.0
+20251001,Multan,IT & Systems,428610.0
+20251001,Multan,Loan Loss Provision,1071525.0
+20251101,Lahore,Interest Income - Personal,7792200.0
+20251101,Lahore,Interest Income - SME,10189800.0
+20251101,Lahore,Advisory Fees,3146850.0
+20251101,Lahore,Insurance Commission,2097900.0
+20251101,Lahore,Staff Costs,6443550.0
+20251101,Lahore,Rent & Utilities,1648350.0
+20251101,Lahore,Marketing,1048950.0
+20251101,Lahore,IT & Systems,899100.0
+20251101,Lahore,Loan Loss Provision,2247750.0
+20251101,Karachi,Interest Income - Personal,8658000.0
+20251101,Karachi,Interest Income - SME,11322000.0
+20251101,Karachi,Advisory Fees,3496500.0
+20251101,Karachi,Insurance Commission,2331000.0
+20251101,Karachi,Staff Costs,7159500.0
+20251101,Karachi,Rent & Utilities,1831500.0
+20251101,Karachi,Marketing,1165500.0
+20251101,Karachi,IT & Systems,999000.0
+20251101,Karachi,Loan Loss Provision,2497500.0
+20251101,Islamabad,Interest Income - Personal,6349200.0
+20251101,Islamabad,Interest Income - SME,8302800.0
+20251101,Islamabad,Advisory Fees,2564100.0
+20251101,Islamabad,Insurance Commission,1709400.0
+20251101,Islamabad,Staff Costs,5250300.0
+20251101,Islamabad,Rent & Utilities,1343100.0
+20251101,Islamabad,Marketing,854700.0
+20251101,Islamabad,IT & Systems,732600.0
+20251101,Islamabad,Loan Loss Provision,1831500.0
+20251101,Faisalabad,Interest Income - Personal,4617600.0
+20251101,Faisalabad,Interest Income - SME,6038400.0
+20251101,Faisalabad,Advisory Fees,1864800.0
+20251101,Faisalabad,Insurance Commission,1243200.0
+20251101,Faisalabad,Staff Costs,3818400.0
+20251101,Faisalabad,Rent & Utilities,976800.0
+20251101,Faisalabad,Marketing,621600.0
+20251101,Faisalabad,IT & Systems,532800.0
+20251101,Faisalabad,Loan Loss Provision,1332000.0
+20251101,Multan,Interest Income - Personal,3751800.0
+20251101,Multan,Interest Income - SME,4906200.0
+20251101,Multan,Advisory Fees,1515150.0
+20251101,Multan,Insurance Commission,1010100.0
+20251101,Multan,Staff Costs,3102450.0
+20251101,Multan,Rent & Utilities,793650.0
+20251101,Multan,Marketing,505050.0
+20251101,Multan,IT & Systems,432900.0
+20251101,Multan,Loan Loss Provision,1082250.0
+20251201,Lahore,Interest Income - Personal,7869420.0
+20251201,Lahore,Interest Income - SME,10290780.0
+20251201,Lahore,Advisory Fees,3178035.0
+20251201,Lahore,Insurance Commission,2118690.0
+20251201,Lahore,Staff Costs,6507405.0
+20251201,Lahore,Rent & Utilities,1664685.0
+20251201,Lahore,Marketing,1059345.0
+20251201,Lahore,IT & Systems,908010.0
+20251201,Lahore,Loan Loss Provision,2270025.0
+20251201,Karachi,Interest Income - Personal,8743800.0
+20251201,Karachi,Interest Income - SME,11434200.0
+20251201,Karachi,Advisory Fees,3531150.0
+20251201,Karachi,Insurance Commission,2354100.0
+20251201,Karachi,Staff Costs,7230450.0
+20251201,Karachi,Rent & Utilities,1849650.0
+20251201,Karachi,Marketing,1177050.0
+20251201,Karachi,IT & Systems,1008900.0
+20251201,Karachi,Loan Loss Provision,2522250.0
+20251201,Islamabad,Interest Income - Personal,6412120.0
+20251201,Islamabad,Interest Income - SME,8385080.0
+20251201,Islamabad,Advisory Fees,2589510.0
+20251201,Islamabad,Insurance Commission,1726340.0
+20251201,Islamabad,Staff Costs,5302330.0
+20251201,Islamabad,Rent & Utilities,1356410.0
+20251201,Islamabad,Marketing,863170.0
+20251201,Islamabad,IT & Systems,739860.0
+20251201,Islamabad,Loan Loss Provision,1849650.0
+20251201,Faisalabad,Interest Income - Personal,4663360.0
+20251201,Faisalabad,Interest Income - SME,6098240.0
+20251201,Faisalabad,Advisory Fees,1883280.0
+20251201,Faisalabad,Insurance Commission,1255520.0
+20251201,Faisalabad,Staff Costs,3856240.0
+20251201,Faisalabad,Rent & Utilities,986480.0
+20251201,Faisalabad,Marketing,627760.0
+20251201,Faisalabad,IT & Systems,538080.0
+20251201,Faisalabad,Loan Loss Provision,1345200.0
+20251201,Multan,Interest Income - Personal,3788980.0
+20251201,Multan,Interest Income - SME,4954820.0
+20251201,Multan,Advisory Fees,1530165.0
+20251201,Multan,Insurance Commission,1020110.0
+20251201,Multan,Staff Costs,3133195.0
+20251201,Multan,Rent & Utilities,801515.0
+20251201,Multan,Marketing,510055.0
+20251201,Multan,IT & Systems,437190.0
+20251201,Multan,Loan Loss Provision,1092975.0
+20260101,Lahore,Interest Income - Personal,7946640.0
+20260101,Lahore,Interest Income - SME,10391760.0
+20260101,Lahore,Advisory Fees,3209220.0
+20260101,Lahore,Insurance Commission,2139480.0
+20260101,Lahore,Staff Costs,6571260.0
+20260101,Lahore,Rent & Utilities,1681020.0
+20260101,Lahore,Marketing,1069740.0
+20260101,Lahore,IT & Systems,916920.0
+20260101,Lahore,Loan Loss Provision,2292300.0
+20260101,Karachi,Interest Income - Personal,8829600.0
+20260101,Karachi,Interest Income - SME,11546400.0
+20260101,Karachi,Advisory Fees,3565800.0
+20260101,Karachi,Insurance Commission,2377200.0
+20260101,Karachi,Staff Costs,7301400.0
+20260101,Karachi,Rent & Utilities,1867800.0
+20260101,Karachi,Marketing,1188600.0
+20260101,Karachi,IT & Systems,1018800.0
+20260101,Karachi,Loan Loss Provision,2547000.0
+20260101,Islamabad,Interest Income - Personal,6475040.0
+20260101,Islamabad,Interest Income - SME,8467360.0
+20260101,Islamabad,Advisory Fees,2614920.0
+20260101,Islamabad,Insurance Commission,1743280.0
+20260101,Islamabad,Staff Costs,5354360.0
+20260101,Islamabad,Rent & Utilities,1369720.0
+20260101,Islamabad,Marketing,871640.0
+20260101,Islamabad,IT & Systems,747120.0
+20260101,Islamabad,Loan Loss Provision,1867800.0
+20260101,Faisalabad,Interest Income - Personal,4709120.0
+20260101,Faisalabad,Interest Income - SME,6158080.0
+20260101,Faisalabad,Advisory Fees,1901760.0
+20260101,Faisalabad,Insurance Commission,1267840.0
+20260101,Faisalabad,Staff Costs,3894080.0
+20260101,Faisalabad,Rent & Utilities,996160.0
+20260101,Faisalabad,Marketing,633920.0
+20260101,Faisalabad,IT & Systems,543360.0
+20260101,Faisalabad,Loan Loss Provision,1358400.0
+20260101,Multan,Interest Income - Personal,3826160.0
+20260101,Multan,Interest Income - SME,5003440.0
+20260101,Multan,Advisory Fees,1545180.0
+20260101,Multan,Insurance Commission,1030120.0
+20260101,Multan,Staff Costs,3163940.0
+20260101,Multan,Rent & Utilities,809380.0
+20260101,Multan,Marketing,515060.0
+20260101,Multan,IT & Systems,441480.0
+20260101,Multan,Loan Loss Provision,1103700.0
+20260201,Lahore,Interest Income - Personal,8023860.0
+20260201,Lahore,Interest Income - SME,10492740.0
+20260201,Lahore,Advisory Fees,3240405.0
+20260201,Lahore,Insurance Commission,2160270.0
+20260201,Lahore,Staff Costs,6635115.0
+20260201,Lahore,Rent & Utilities,1697355.0
+20260201,Lahore,Marketing,1080135.0
+20260201,Lahore,IT & Systems,925830.0
+20260201,Lahore,Loan Loss Provision,2314575.0
+20260201,Karachi,Interest Income - Personal,8915400.0
+20260201,Karachi,Interest Income - SME,11658600.0
+20260201,Karachi,Advisory Fees,3600450.0
+20260201,Karachi,Insurance Commission,2400300.0
+20260201,Karachi,Staff Costs,7372350.0
+20260201,Karachi,Rent & Utilities,1885950.0
+20260201,Karachi,Marketing,1200150.0
+20260201,Karachi,IT & Systems,1028700.0
+20260201,Karachi,Loan Loss Provision,2571750.0
+20260201,Islamabad,Interest Income - Personal,6537960.0
+20260201,Islamabad,Interest Income - SME,8549640.0
+20260201,Islamabad,Advisory Fees,2640330.0
+20260201,Islamabad,Insurance Commission,1760220.0
+20260201,Islamabad,Staff Costs,5406390.0
+20260201,Islamabad,Rent & Utilities,1383030.0
+20260201,Islamabad,Marketing,880110.0
+20260201,Islamabad,IT & Systems,754380.0
+20260201,Islamabad,Loan Loss Provision,1885950.0
+20260201,Faisalabad,Interest Income - Personal,4754880.0
+20260201,Faisalabad,Interest Income - SME,6217920.0
+20260201,Faisalabad,Advisory Fees,1920240.0
+20260201,Faisalabad,Insurance Commission,1280160.0
+20260201,Faisalabad,Staff Costs,3931920.0
+20260201,Faisalabad,Rent & Utilities,1005840.0
+20260201,Faisalabad,Marketing,640080.0
+20260201,Faisalabad,IT & Systems,548640.0
+20260201,Faisalabad,Loan Loss Provision,1371600.0
+20260201,Multan,Interest Income - Personal,3863340.0
+20260201,Multan,Interest Income - SME,5052060.0
+20260201,Multan,Advisory Fees,1560195.0
+20260201,Multan,Insurance Commission,1040130.0
+20260201,Multan,Staff Costs,3194685.0
+20260201,Multan,Rent & Utilities,817245.0
+20260201,Multan,Marketing,520065.0
+20260201,Multan,IT & Systems,445770.0
+20260201,Multan,Loan Loss Provision,1114425.0
+20260301,Lahore,Interest Income - Personal,8101080.0
+20260301,Lahore,Interest Income - SME,10593720.0
+20260301,Lahore,Advisory Fees,3271590.0
+20260301,Lahore,Insurance Commission,2181060.0
+20260301,Lahore,Staff Costs,6698970.0
+20260301,Lahore,Rent & Utilities,1713690.0
+20260301,Lahore,Marketing,1090530.0
+20260301,Lahore,IT & Systems,934740.0
+20260301,Lahore,Loan Loss Provision,2336850.0
+20260301,Karachi,Interest Income - Personal,9001200.0
+20260301,Karachi,Interest Income - SME,11770800.0
+20260301,Karachi,Advisory Fees,3635100.0
+20260301,Karachi,Insurance Commission,2423400.0
+20260301,Karachi,Staff Costs,7443300.0
+20260301,Karachi,Rent & Utilities,1904100.0
+20260301,Karachi,Marketing,1211700.0
+20260301,Karachi,IT & Systems,1038600.0
+20260301,Karachi,Loan Loss Provision,2596500.0
+20260301,Islamabad,Interest Income - Personal,6600880.0
+20260301,Islamabad,Interest Income - SME,8631920.0
+20260301,Islamabad,Advisory Fees,2665740.0
+20260301,Islamabad,Insurance Commission,1777160.0
+20260301,Islamabad,Staff Costs,5458420.0
+20260301,Islamabad,Rent & Utilities,1396340.0
+20260301,Islamabad,Marketing,888580.0
+20260301,Islamabad,IT & Systems,761640.0
+20260301,Islamabad,Loan Loss Provision,1904100.0
+20260301,Faisalabad,Interest Income - Personal,4800640.0
+20260301,Faisalabad,Interest Income - SME,6277760.0
+20260301,Faisalabad,Advisory Fees,1938720.0
+20260301,Faisalabad,Insurance Commission,1292480.0
+20260301,Faisalabad,Staff Costs,3969760.0
+20260301,Faisalabad,Rent & Utilities,1015520.0
+20260301,Faisalabad,Marketing,646240.0
+20260301,Faisalabad,IT & Systems,553920.0
+20260301,Faisalabad,Loan Loss Provision,1384800.0
+20260301,Multan,Interest Income - Personal,3900520.0
+20260301,Multan,Interest Income - SME,5100680.0
+20260301,Multan,Advisory Fees,1575210.0
+20260301,Multan,Insurance Commission,1050140.0
+20260301,Multan,Staff Costs,3225430.0
+20260301,Multan,Rent & Utilities,825110.0
+20260301,Multan,Marketing,525070.0
+20260301,Multan,IT & Systems,450060.0
+20260301,Multan,Loan Loss Provision,1125150.0
+20260401,Lahore,Interest Income - Personal,8178300.0
+20260401,Lahore,Interest Income - SME,10694700.0
+20260401,Lahore,Advisory Fees,3302775.0
+20260401,Lahore,Insurance Commission,2201850.0
+20260401,Lahore,Staff Costs,6762825.0
+20260401,Lahore,Rent & Utilities,1730025.0
+20260401,Lahore,Marketing,1100925.0
+20260401,Lahore,IT & Systems,943650.0
+20260401,Lahore,Loan Loss Provision,2359125.0
+20260401,Karachi,Interest Income - Personal,9087000.0
+20260401,Karachi,Interest Income - SME,11883000.0
+20260401,Karachi,Advisory Fees,3669750.0
+20260401,Karachi,Insurance Commission,2446500.0
+20260401,Karachi,Staff Costs,7514250.0
+20260401,Karachi,Rent & Utilities,1922250.0
+20260401,Karachi,Marketing,1223250.0
+20260401,Karachi,IT & Systems,1048500.0
+20260401,Karachi,Loan Loss Provision,2621250.0
+20260401,Islamabad,Interest Income - Personal,6663800.0
+20260401,Islamabad,Interest Income - SME,8714200.0
+20260401,Islamabad,Advisory Fees,2691150.0
+20260401,Islamabad,Insurance Commission,1794100.0
+20260401,Islamabad,Staff Costs,5510450.0
+20260401,Islamabad,Rent & Utilities,1409650.0
+20260401,Islamabad,Marketing,897050.0
+20260401,Islamabad,IT & Systems,768900.0
+20260401,Islamabad,Loan Loss Provision,1922250.0
+20260401,Faisalabad,Interest Income - Personal,4846400.0
+20260401,Faisalabad,Interest Income - SME,6337600.0
+20260401,Faisalabad,Advisory Fees,1957200.0
+20260401,Faisalabad,Insurance Commission,1304800.0
+20260401,Faisalabad,Staff Costs,4007600.0
+20260401,Faisalabad,Rent & Utilities,1025200.0
+20260401,Faisalabad,Marketing,652400.0
+20260401,Faisalabad,IT & Systems,559200.0
+20260401,Faisalabad,Loan Loss Provision,1398000.0
+20260401,Multan,Interest Income - Personal,3937700.0
+20260401,Multan,Interest Income - SME,5149300.0
+20260401,Multan,Advisory Fees,1590225.0
+20260401,Multan,Insurance Commission,1060150.0
+20260401,Multan,Staff Costs,3256175.0
+20260401,Multan,Rent & Utilities,832975.0
+20260401,Multan,Marketing,530075.0
+20260401,Multan,IT & Systems,454350.0
+20260401,Multan,Loan Loss Provision,1135875.0
+20260501,Lahore,Interest Income - Personal,8255520.0
+20260501,Lahore,Interest Income - SME,10795680.0
+20260501,Lahore,Advisory Fees,3333960.0
+20260501,Lahore,Insurance Commission,2222640.0
+20260501,Lahore,Staff Costs,6826680.0
+20260501,Lahore,Rent & Utilities,1746360.0
+20260501,Lahore,Marketing,1111320.0
+20260501,Lahore,IT & Systems,952560.0
+20260501,Lahore,Loan Loss Provision,2381400.0
+20260501,Karachi,Interest Income - Personal,9172800.0
+20260501,Karachi,Interest Income - SME,11995200.0
+20260501,Karachi,Advisory Fees,3704400.0
+20260501,Karachi,Insurance Commission,2469600.0
+20260501,Karachi,Staff Costs,7585200.0
+20260501,Karachi,Rent & Utilities,1940400.0
+20260501,Karachi,Marketing,1234800.0
+20260501,Karachi,IT & Systems,1058400.0
+20260501,Karachi,Loan Loss Provision,2646000.0
+20260501,Islamabad,Interest Income - Personal,6726720.0
+20260501,Islamabad,Interest Income - SME,8796480.0
+20260501,Islamabad,Advisory Fees,2716560.0
+20260501,Islamabad,Insurance Commission,1811040.0
+20260501,Islamabad,Staff Costs,5562480.0
+20260501,Islamabad,Rent & Utilities,1422960.0
+20260501,Islamabad,Marketing,905520.0
+20260501,Islamabad,IT & Systems,776160.0
+20260501,Islamabad,Loan Loss Provision,1940400.0
+20260501,Faisalabad,Interest Income - Personal,4892160.0
+20260501,Faisalabad,Interest Income - SME,6397440.0
+20260501,Faisalabad,Advisory Fees,1975680.0
+20260501,Faisalabad,Insurance Commission,1317120.0
+20260501,Faisalabad,Staff Costs,4045440.0
+20260501,Faisalabad,Rent & Utilities,1034880.0
+20260501,Faisalabad,Marketing,658560.0
+20260501,Faisalabad,IT & Systems,564480.0
+20260501,Faisalabad,Loan Loss Provision,1411200.0
+20260501,Multan,Interest Income - Personal,3974880.0
+20260501,Multan,Interest Income - SME,5197920.0
+20260501,Multan,Advisory Fees,1605240.0
+20260501,Multan,Insurance Commission,1070160.0
+20260501,Multan,Staff Costs,3286920.0
+20260501,Multan,Rent & Utilities,840840.0
+20260501,Multan,Marketing,535080.0
+20260501,Multan,IT & Systems,458640.0
+20260501,Multan,Loan Loss Provision,1146600.0
+20260601,Lahore,Interest Income - Personal,8332740.0
+20260601,Lahore,Interest Income - SME,10896660.0
+20260601,Lahore,Advisory Fees,3365145.0
+20260601,Lahore,Insurance Commission,2243430.0
+20260601,Lahore,Staff Costs,6890535.0
+20260601,Lahore,Rent & Utilities,1762695.0
+20260601,Lahore,Marketing,1121715.0
+20260601,Lahore,IT & Systems,961470.0
+20260601,Lahore,Loan Loss Provision,2403675.0
+20260601,Karachi,Interest Income - Personal,9258600.0
+20260601,Karachi,Interest Income - SME,12107400.0
+20260601,Karachi,Advisory Fees,3739050.0
+20260601,Karachi,Insurance Commission,2492700.0
+20260601,Karachi,Staff Costs,7656150.0
+20260601,Karachi,Rent & Utilities,1958550.0
+20260601,Karachi,Marketing,1246350.0
+20260601,Karachi,IT & Systems,1068300.0
+20260601,Karachi,Loan Loss Provision,2670750.0
+20260601,Islamabad,Interest Income - Personal,6789640.0
+20260601,Islamabad,Interest Income - SME,8878760.0
+20260601,Islamabad,Advisory Fees,2741970.0
+20260601,Islamabad,Insurance Commission,1827980.0
+20260601,Islamabad,Staff Costs,5614510.0
+20260601,Islamabad,Rent & Utilities,1436270.0
+20260601,Islamabad,Marketing,913990.0
+20260601,Islamabad,IT & Systems,783420.0
+20260601,Islamabad,Loan Loss Provision,1958550.0
+20260601,Faisalabad,Interest Income - Personal,4937920.0
+20260601,Faisalabad,Interest Income - SME,6457280.0
+20260601,Faisalabad,Advisory Fees,1994160.0
+20260601,Faisalabad,Insurance Commission,1329440.0
+20260601,Faisalabad,Staff Costs,4083280.0
+20260601,Faisalabad,Rent & Utilities,1044560.0
+20260601,Faisalabad,Marketing,664720.0
+20260601,Faisalabad,IT & Systems,569760.0
+20260601,Faisalabad,Loan Loss Provision,1424400.0
+20260601,Multan,Interest Income - Personal,4012060.0
+20260601,Multan,Interest Income - SME,5246540.0
+20260601,Multan,Advisory Fees,1620255.0
+20260601,Multan,Insurance Commission,1080170.0
+20260601,Multan,Staff Costs,3317665.0
+20260601,Multan,Rent & Utilities,848705.0
+20260601,Multan,Marketing,540085.0
+20260601,Multan,IT & Systems,462930.0
+20260601,Multan,Loan Loss Provision,1157325.0
+20260701,Lahore,Interest Income - Personal,8409960.0
+20260701,Lahore,Interest Income - SME,10997640.0
+20260701,Lahore,Advisory Fees,3396330.0
+20260701,Lahore,Insurance Commission,2264220.0
+20260701,Lahore,Staff Costs,6954390.0
+20260701,Lahore,Rent & Utilities,1779030.0
+20260701,Lahore,Marketing,1132110.0
+20260701,Lahore,IT & Systems,970380.0
+20260701,Lahore,Loan Loss Provision,2425950.0
+20260701,Karachi,Interest Income - Personal,9344400.0
+20260701,Karachi,Interest Income - SME,12219600.0
+20260701,Karachi,Advisory Fees,3773700.0
+20260701,Karachi,Insurance Commission,2515800.0
+20260701,Karachi,Staff Costs,7727100.0
+20260701,Karachi,Rent & Utilities,1976700.0
+20260701,Karachi,Marketing,1257900.0
+20260701,Karachi,IT & Systems,1078200.0
+20260701,Karachi,Loan Loss Provision,2695500.0
+20260701,Islamabad,Interest Income - Personal,6852560.0
+20260701,Islamabad,Interest Income - SME,8961040.0
+20260701,Islamabad,Advisory Fees,2767380.0
+20260701,Islamabad,Insurance Commission,1844920.0
+20260701,Islamabad,Staff Costs,5666540.0
+20260701,Islamabad,Rent & Utilities,1449580.0
+20260701,Islamabad,Marketing,922460.0
+20260701,Islamabad,IT & Systems,790680.0
+20260701,Islamabad,Loan Loss Provision,1976700.0
+20260701,Faisalabad,Interest Income - Personal,4983680.0
+20260701,Faisalabad,Interest Income - SME,6517120.0
+20260701,Faisalabad,Advisory Fees,2012640.0
+20260701,Faisalabad,Insurance Commission,1341760.0
+20260701,Faisalabad,Staff Costs,4121120.0
+20260701,Faisalabad,Rent & Utilities,1054240.0
+20260701,Faisalabad,Marketing,670880.0
+20260701,Faisalabad,IT & Systems,575040.0
+20260701,Faisalabad,Loan Loss Provision,1437600.0
+20260701,Multan,Interest Income - Personal,4049240.0
+20260701,Multan,Interest Income - SME,5295160.0
+20260701,Multan,Advisory Fees,1635270.0
+20260701,Multan,Insurance Commission,1090180.0
+20260701,Multan,Staff Costs,3348410.0
+20260701,Multan,Rent & Utilities,856570.0
+20260701,Multan,Marketing,545090.0
+20260701,Multan,IT & Systems,467220.0
+20260701,Multan,Loan Loss Provision,1168050.0
+20260801,Lahore,Interest Income - Personal,8487180.0
+20260801,Lahore,Interest Income - SME,11098620.0
+20260801,Lahore,Advisory Fees,3427515.0
+20260801,Lahore,Insurance Commission,2285010.0
+20260801,Lahore,Staff Costs,7018245.0
+20260801,Lahore,Rent & Utilities,1795365.0
+20260801,Lahore,Marketing,1142505.0
+20260801,Lahore,IT & Systems,979290.0
+20260801,Lahore,Loan Loss Provision,2448225.0
+20260801,Karachi,Interest Income - Personal,9430200.0
+20260801,Karachi,Interest Income - SME,12331800.0
+20260801,Karachi,Advisory Fees,3808350.0
+20260801,Karachi,Insurance Commission,2538900.0
+20260801,Karachi,Staff Costs,7798050.0
+20260801,Karachi,Rent & Utilities,1994850.0
+20260801,Karachi,Marketing,1269450.0
+20260801,Karachi,IT & Systems,1088100.0
+20260801,Karachi,Loan Loss Provision,2720250.0
+20260801,Islamabad,Interest Income - Personal,6915480.0
+20260801,Islamabad,Interest Income - SME,9043320.0
+20260801,Islamabad,Advisory Fees,2792790.0
+20260801,Islamabad,Insurance Commission,1861860.0
+20260801,Islamabad,Staff Costs,5718570.0
+20260801,Islamabad,Rent & Utilities,1462890.0
+20260801,Islamabad,Marketing,930930.0
+20260801,Islamabad,IT & Systems,797940.0
+20260801,Islamabad,Loan Loss Provision,1994850.0
+20260801,Faisalabad,Interest Income - Personal,5029440.0
+20260801,Faisalabad,Interest Income - SME,6576960.0
+20260801,Faisalabad,Advisory Fees,2031120.0
+20260801,Faisalabad,Insurance Commission,1354080.0
+20260801,Faisalabad,Staff Costs,4158960.0
+20260801,Faisalabad,Rent & Utilities,1063920.0
+20260801,Faisalabad,Marketing,677040.0
+20260801,Faisalabad,IT & Systems,580320.0
+20260801,Faisalabad,Loan Loss Provision,1450800.0
+20260801,Multan,Interest Income - Personal,4086420.0
+20260801,Multan,Interest Income - SME,5343780.0
+20260801,Multan,Advisory Fees,1650285.0
+20260801,Multan,Insurance Commission,1100190.0
+20260801,Multan,Staff Costs,3379155.0
+20260801,Multan,Rent & Utilities,864435.0
+20260801,Multan,Marketing,550095.0
+20260801,Multan,IT & Systems,471510.0
+20260801,Multan,Loan Loss Provision,1178775.0
+20260901,Lahore,Interest Income - Personal,8564400.0
+20260901,Lahore,Interest Income - SME,11199600.0
+20260901,Lahore,Advisory Fees,3458700.0
+20260901,Lahore,Insurance Commission,2305800.0
+20260901,Lahore,Staff Costs,7082100.0
+20260901,Lahore,Rent & Utilities,1811700.0
+20260901,Lahore,Marketing,1152900.0
+20260901,Lahore,IT & Systems,988200.0
+20260901,Lahore,Loan Loss Provision,2470500.0
+20260901,Karachi,Interest Income - Personal,9516000.0
+20260901,Karachi,Interest Income - SME,12444000.0
+20260901,Karachi,Advisory Fees,3843000.0
+20260901,Karachi,Insurance Commission,2562000.0
+20260901,Karachi,Staff Costs,7869000.0
+20260901,Karachi,Rent & Utilities,2013000.0
+20260901,Karachi,Marketing,1281000.0
+20260901,Karachi,IT & Systems,1098000.0
+20260901,Karachi,Loan Loss Provision,2745000.0
+20260901,Islamabad,Interest Income - Personal,6978400.0
+20260901,Islamabad,Interest Income - SME,9125600.0
+20260901,Islamabad,Advisory Fees,2818200.0
+20260901,Islamabad,Insurance Commission,1878800.0
+20260901,Islamabad,Staff Costs,5770600.0
+20260901,Islamabad,Rent & Utilities,1476200.0
+20260901,Islamabad,Marketing,939400.0
+20260901,Islamabad,IT & Systems,805200.0
+20260901,Islamabad,Loan Loss Provision,2013000.0
+20260901,Faisalabad,Interest Income - Personal,5075200.0
+20260901,Faisalabad,Interest Income - SME,6636800.0
+20260901,Faisalabad,Advisory Fees,2049600.0
+20260901,Faisalabad,Insurance Commission,1366400.0
+20260901,Faisalabad,Staff Costs,4196800.0
+20260901,Faisalabad,Rent & Utilities,1073600.0
+20260901,Faisalabad,Marketing,683200.0
+20260901,Faisalabad,IT & Systems,585600.0
+20260901,Faisalabad,Loan Loss Provision,1464000.0
+20260901,Multan,Interest Income - Personal,4123600.0
+20260901,Multan,Interest Income - SME,5392400.0
+20260901,Multan,Advisory Fees,1665300.0
+20260901,Multan,Insurance Commission,1110200.0
+20260901,Multan,Staff Costs,3409900.0
+20260901,Multan,Rent & Utilities,872300.0
+20260901,Multan,Marketing,555100.0
+20260901,Multan,IT & Systems,475800.0
+20260901,Multan,Loan Loss Provision,1189500.0
+20261001,Lahore,Interest Income - Personal,8641620.0
+20261001,Lahore,Interest Income - SME,11300580.0
+20261001,Lahore,Advisory Fees,3489885.0
+20261001,Lahore,Insurance Commission,2326590.0
+20261001,Lahore,Staff Costs,7145955.0
+20261001,Lahore,Rent & Utilities,1828035.0
+20261001,Lahore,Marketing,1163295.0
+20261001,Lahore,IT & Systems,997110.0
+20261001,Lahore,Loan Loss Provision,2492775.0
+20261001,Karachi,Interest Income - Personal,9601800.0
+20261001,Karachi,Interest Income - SME,12556200.0
+20261001,Karachi,Advisory Fees,3877650.0
+20261001,Karachi,Insurance Commission,2585100.0
+20261001,Karachi,Staff Costs,7939950.0
+20261001,Karachi,Rent & Utilities,2031150.0
+20261001,Karachi,Marketing,1292550.0
+20261001,Karachi,IT & Systems,1107900.0
+20261001,Karachi,Loan Loss Provision,2769750.0
+20261001,Islamabad,Interest Income - Personal,7041320.0
+20261001,Islamabad,Interest Income - SME,9207880.0
+20261001,Islamabad,Advisory Fees,2843610.0
+20261001,Islamabad,Insurance Commission,1895740.0
+20261001,Islamabad,Staff Costs,5822630.0
+20261001,Islamabad,Rent & Utilities,1489510.0
+20261001,Islamabad,Marketing,947870.0
+20261001,Islamabad,IT & Systems,812460.0
+20261001,Islamabad,Loan Loss Provision,2031150.0
+20261001,Faisalabad,Interest Income - Personal,5120960.0
+20261001,Faisalabad,Interest Income - SME,6696640.0
+20261001,Faisalabad,Advisory Fees,2068080.0
+20261001,Faisalabad,Insurance Commission,1378720.0
+20261001,Faisalabad,Staff Costs,4234640.0
+20261001,Faisalabad,Rent & Utilities,1083280.0
+20261001,Faisalabad,Marketing,689360.0
+20261001,Faisalabad,IT & Systems,590880.0
+20261001,Faisalabad,Loan Loss Provision,1477200.0
+20261001,Multan,Interest Income - Personal,4160780.0
+20261001,Multan,Interest Income - SME,5441020.0
+20261001,Multan,Advisory Fees,1680315.0
+20261001,Multan,Insurance Commission,1120210.0
+20261001,Multan,Staff Costs,3440645.0
+20261001,Multan,Rent & Utilities,880165.0
+20261001,Multan,Marketing,560105.0
+20261001,Multan,IT & Systems,480090.0
+20261001,Multan,Loan Loss Provision,1200225.0
+20261101,Lahore,Interest Income - Personal,8718840.0
+20261101,Lahore,Interest Income - SME,11401560.0
+20261101,Lahore,Advisory Fees,3521070.0
+20261101,Lahore,Insurance Commission,2347380.0
+20261101,Lahore,Staff Costs,7209810.0
+20261101,Lahore,Rent & Utilities,1844370.0
+20261101,Lahore,Marketing,1173690.0
+20261101,Lahore,IT & Systems,1006020.0
+20261101,Lahore,Loan Loss Provision,2515050.0
+20261101,Karachi,Interest Income - Personal,9687600.0
+20261101,Karachi,Interest Income - SME,12668400.0
+20261101,Karachi,Advisory Fees,3912300.0
+20261101,Karachi,Insurance Commission,2608200.0
+20261101,Karachi,Staff Costs,8010900.0
+20261101,Karachi,Rent & Utilities,2049300.0
+20261101,Karachi,Marketing,1304100.0
+20261101,Karachi,IT & Systems,1117800.0
+20261101,Karachi,Loan Loss Provision,2794500.0
+20261101,Islamabad,Interest Income - Personal,7104240.0
+20261101,Islamabad,Interest Income - SME,9290160.0
+20261101,Islamabad,Advisory Fees,2869020.0
+20261101,Islamabad,Insurance Commission,1912680.0
+20261101,Islamabad,Staff Costs,5874660.0
+20261101,Islamabad,Rent & Utilities,1502820.0
+20261101,Islamabad,Marketing,956340.0
+20261101,Islamabad,IT & Systems,819720.0
+20261101,Islamabad,Loan Loss Provision,2049300.0
+20261101,Faisalabad,Interest Income - Personal,5166720.0
+20261101,Faisalabad,Interest Income - SME,6756480.0
+20261101,Faisalabad,Advisory Fees,2086560.0
+20261101,Faisalabad,Insurance Commission,1391040.0
+20261101,Faisalabad,Staff Costs,4272480.0
+20261101,Faisalabad,Rent & Utilities,1092960.0
+20261101,Faisalabad,Marketing,695520.0
+20261101,Faisalabad,IT & Systems,596160.0
+20261101,Faisalabad,Loan Loss Provision,1490400.0
+20261101,Multan,Interest Income - Personal,4197960.0
+20261101,Multan,Interest Income - SME,5489640.0
+20261101,Multan,Advisory Fees,1695330.0
+20261101,Multan,Insurance Commission,1130220.0
+20261101,Multan,Staff Costs,3471390.0
+20261101,Multan,Rent & Utilities,888030.0
+20261101,Multan,Marketing,565110.0
+20261101,Multan,IT & Systems,484380.0
+20261101,Multan,Loan Loss Provision,1210950.0

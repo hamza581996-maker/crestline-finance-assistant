@@ -1,0 +1,10 @@
+account,type,group,product_line,sort_order
+Interest Income - Personal,Revenue,Interest Income,Personal Loans,1
+Interest Income - SME,Revenue,Interest Income,SME Loans,2
+Advisory Fees,Revenue,Fee Income,Advisory,3
+Insurance Commission,Revenue,Fee Income,Insurance,4
+Staff Costs,Expense,Operating Costs,Overheads,5
+Rent & Utilities,Expense,Operating Costs,Overheads,6
+Marketing,Expense,Operating Costs,Overheads,7
+IT & Systems,Expense,Operating Costs,Overheads,8
+Loan Loss Provision,Expense,Credit Losses,SME Loans,9
